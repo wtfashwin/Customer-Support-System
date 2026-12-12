@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@ai-sdk/groq": "^1.0.0",
-    "@hono/node-server": "^1.13.0",
+    "@hono/node-server": "^1.19.19",
     "@hono/zod-validator": "^0.4.0",
     "@repo/database": "workspace:*",
     "@repo/shared-types": "workspace:*",
@@ -33,7 +33,7 @@
     "ai": "^4.0.0",
     "dotenv": "^17.2.3",
     "groq-sdk": "^0.8.0",
-    "hono": "^4.6.0",
+    "hono": "~4.12.25",
     "pino": "^9.5.0",
     "zod": "^3.23.0"
   },
